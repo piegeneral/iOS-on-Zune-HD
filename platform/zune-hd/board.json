@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "target": "Microsoft Zune HD (Pavo)",
+  "firmware_reference": "4.5",
+  "evidence_policy": "Every hardware claim must carry a source URL and an explicit confidence status.",
+  "components": {
+    "soc": {
+      "value": "NVIDIA Tegra APX 2600; AP16 chip family",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "Project Lyra reports chip ID 0x00031617 and identifies chip 0x16 as AP16."
+    },
+    "application_cpu": {
+      "value": "ARM11 application core",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "Exact ARM architecture revision, supported instruction modes, and ABI still require a primary technical reference."
+    },
+    "gpu": {
+      "value": "GeForce ULP",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "Display programming details are not yet implemented."
+    },
+    "avp": {
+      "value": "Separate audio/video coprocessor",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "Firmware contains AVP runtime and codec images; this project does not redistribute them."
+    },
+    "ram": {
+      "value": "128 MiB",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "Exact physical address map and reservations remain to be established."
+    },
+    "display": {
+      "value": "480 x 272 capacitive OLED",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "The compositor scanout surface is described as 272 x 480 A8R8G8B8; panel orientation and framebuffer path need a dedicated audit."
+    },
+    "operating_system": {
+      "value": "Windows CE 6.0",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "Firmware 4.5 is the reference baseline for this board profile."
+    },
+    "wireless": {
+      "value": "802.11 b/g Wi-Fi",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/platform/",
+      "notes": "Chip-level driver and interface details are not yet mapped."
+    },
+    "storage": {
+      "value": "Managed NAND presented as eMMC",
+      "status": "documented",
+      "source": "https://wiki.zune.moe/device/zune-hd/storage/overview/",
+      "notes": "Do not treat this as raw NAND access; controller handles flash translation, wear levelling, and ECC."
+    },
+    "interrupt_controller": {
+      "value": null,
+      "status": "unknown",
+      "source": null,
+      "notes": "Do not invent interrupt IDs or controller addresses."
+    },
+    "timer_and_clock_tree": {
+      "value": null,
+      "status": "unknown",
+      "source": null,
+      "notes": "Requires SoC documentation or verified reverse-engineering notes."
+    },
+    "physical_memory_map": {
+      "value": null,
+      "status": "unknown",
+      "source": null,
+      "notes": "The CE virtual address observations are not a substitute for a physical SoC memory map."
+    },
+    "boot_execution_path": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://wiki.zune.moe/device/zune-hd/storage/internals/",
+      "notes": "Boot storage contains signed metadata and encrypted bootloader copies. No bootloader bypass or undocumented execution path is assumed."
+    }
+  }
+}
