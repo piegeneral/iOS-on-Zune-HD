@@ -1,0 +1,27 @@
+{
+  "project": "iOS-on-Zune-HD",
+  "software_target": {
+    "name": "iPhone OS 3.1.3",
+    "status": "historical_research_baseline",
+    "exact_device_build_verified": false
+  },
+  "hardware_target": {
+    "name": "Microsoft Zune HD",
+    "model_family": "Zune HD",
+    "soc_family": "NVIDIA Tegra APX 2600 / AP16 (reported; verify exact revision)",
+    "cpu": "ARM11-class 32-bit (reported; verify architecture level)",
+    "ram_mib": 128,
+    "display": {
+      "technology": "OLED",
+      "width": 480,
+      "height": 272,
+      "diagonal_inches": 3.3
+    }
+  },
+  "project_state": {
+    "bootable": false,
+    "physical_hardware_tested": false,
+    "kernel_implemented": false,
+    "drivers_implemented": false
+  }
+}
