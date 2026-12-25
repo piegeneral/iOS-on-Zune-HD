@@ -18,7 +18,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate target metadata
+      - name: Validate project target metadata
         run: python tools/check_target.py
+      - name: Validate evidence-backed board profile
+        run: python tools/validate_board.py
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
